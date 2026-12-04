@@ -1,18 +1,5 @@
 [
   {
-    "id": "gh_datadog_6512326",
-    "title": "Commercial Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Seoul, South Korea",
-    "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_1694375",
     "title": "Commercial Account Executive",
     "company": "Datadog",
@@ -39,19 +26,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_6009777",
-    "title": "Commercial Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Tokyo, Japan",
-    "url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_7463765",
     "title": "Commercial Account Executive",
     "company": "Datadog",
@@ -65,6 +39,19 @@
     "first_seen": "28/09/2026"
   },
   {
+    "id": "gh_datadog_6009777",
+    "title": "Commercial Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_datadog_6512321",
     "title": "Commercial Account Executive",
     "company": "Datadog",
@@ -72,6 +59,19 @@
     "status": "open",
     "location": "Bangalore, India",
     "url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_6512326",
+    "title": "Commercial Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Seoul, South Korea",
+    "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
     "tags": [
       "Account Executive"
     ],
@@ -302,20 +302,6 @@
     "first_seen": "13/10/2026"
   },
   {
-    "id": "gh_datadog_8130580",
-    "title": "Commercial & Mid-Market Sales Engineer",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Seoul, South Korea",
-    "url": "https://careers.datadoghq.com/detail/8130580/?gh_jid=8130580",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_8131949",
     "title": "Commercial & Mid-Market Sales Engineer",
     "company": "Datadog",
@@ -323,6 +309,20 @@
     "status": "open",
     "location": "Seoul, South Korea",
     "url": "https://careers.datadoghq.com/detail/8131949/?gh_jid=8131949",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_8130580",
+    "title": "Commercial & Mid-Market Sales Engineer",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Seoul, South Korea",
+    "url": "https://careers.datadoghq.com/detail/8130580/?gh_jid=8130580",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
@@ -440,18 +440,18 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_8125958",
+    "id": "gh_datadog_7409198",
     "title": "Major Account Manager",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958",
+    "location": "Boston, Massachusetts, USA; New York, New York, USA",
+    "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
     ],
-    "first_seen": "28/10/2026"
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_datadog_7492312",
@@ -468,18 +468,18 @@
     "first_seen": "18/11/2026"
   },
   {
-    "id": "gh_datadog_7409198",
+    "id": "gh_datadog_8125958",
     "title": "Major Account Manager",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Boston, Massachusetts, USA; New York, New York, USA",
-    "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198",
+    "location": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
     ],
-    "first_seen": "28/09/2026"
+    "first_seen": "28/10/2026"
   },
   {
     "id": "gh_datadog_7630041",
@@ -592,13 +592,13 @@
     "first_seen": "04/11/2026"
   },
   {
-    "id": "gh_datadog_6163246",
+    "id": "gh_datadog_6523631",
     "title": "Mid Market Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Denver, Colorado, USA",
-    "url": "https://careers.datadoghq.com/detail/6163246/?gh_jid=6163246",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.datadoghq.com/detail/6523631/?gh_jid=6523631",
     "tags": [
       "Account Executive"
     ],
@@ -618,13 +618,13 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_6523631",
+    "id": "gh_datadog_6163246",
     "title": "Mid Market Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Tokyo, Japan",
-    "url": "https://careers.datadoghq.com/detail/6523631/?gh_jid=6523631",
+    "location": "Denver, Colorado, USA",
+    "url": "https://careers.datadoghq.com/detail/6163246/?gh_jid=6163246",
     "tags": [
       "Account Executive"
     ],
@@ -813,6 +813,19 @@
     "first_seen": "13/10/2026"
   },
   {
+    "id": "gh_datadog_8440361",
+    "title": "Sales Development Representative (Indonesia Market)",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Singapore, Singapore",
+    "url": "https://careers.datadoghq.com/detail/8440361/?gh_jid=8440361",
+    "tags": [
+      "SDR"
+    ],
+    "first_seen": "04/12/2026"
+  },
+  {
     "id": "gh_datadog_8139396",
     "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
     "company": "Datadog",
@@ -921,20 +934,6 @@
     "first_seen": "30/10/2026"
   },
   {
-    "id": "gh_datadog_7905276",
-    "title": "Senior Commercial Counsel",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Singapore, Singapore",
-    "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_8398016",
     "title": "Senior Commercial Counsel",
     "company": "Datadog",
@@ -949,26 +948,66 @@
     "first_seen": "20/11/2026"
   },
   {
-    "id": "gh_datadog_7142205",
+    "id": "gh_datadog_7905276",
+    "title": "Senior Commercial Counsel",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Singapore, Singapore",
+    "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_6522720",
     "title": "Strategic Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Seoul, South Korea",
-    "url": "https://careers.datadoghq.com/detail/7142205/?gh_jid=7142205",
+    "location": "Georgia, USA, Remote; Tennessee, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/6522720/?gh_jid=6522720",
     "tags": [
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_7131396",
+    "id": "gh_datadog_7057036",
     "title": "Strategic Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Mexico City, Mexico",
-    "url": "https://careers.datadoghq.com/detail/7131396/?gh_jid=7131396",
+    "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_8247540",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Mumbai, India",
+    "url": "https://careers.datadoghq.com/detail/8247540/?gh_jid=8247540",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "13/10/2026"
+  },
+  {
+    "id": "gh_datadog_7131726",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Jakarta, Indonesia",
+    "url": "https://careers.datadoghq.com/detail/7131726/?gh_jid=7131726",
     "tags": [
       "Account Executive"
     ],
@@ -988,39 +1027,13 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_7131386",
+    "id": "gh_datadog_7131396",
     "title": "Strategic Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "New York, New York, USA",
-    "url": "https://careers.datadoghq.com/detail/7131386/?gh_jid=7131386",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_7131445",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "San Francisco, California, USA",
-    "url": "https://careers.datadoghq.com/detail/7131445/?gh_jid=7131445",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "06/10/2026"
-  },
-  {
-    "id": "gh_datadog_7131363",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "North Carolina, USA, Remote; South Carolina, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363",
+    "location": "Mexico City, Mexico",
+    "url": "https://careers.datadoghq.com/detail/7131396/?gh_jid=7131396",
     "tags": [
       "Account Executive"
     ],
@@ -1053,19 +1066,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_8247540",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Mumbai, India",
-    "url": "https://careers.datadoghq.com/detail/8247540/?gh_jid=8247540",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "13/10/2026"
-  },
-  {
     "id": "gh_datadog_7131495",
     "title": "Strategic Account Executive",
     "company": "Datadog",
@@ -1073,84 +1073,6 @@
     "status": "open",
     "location": "Washington, USA, Remote",
     "url": "https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_7057036",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_8413335",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Tokyo, Japan",
-    "url": "https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "27/11/2026"
-  },
-  {
-    "id": "gh_datadog_7055008",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sao Paulo, Brazil",
-    "url": "https://careers.datadoghq.com/detail/7055008/?gh_jid=7055008",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_8184643",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Bangalore, India",
-    "url": "https://careers.datadoghq.com/detail/8184643/?gh_jid=8184643",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_7131726",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Jakarta, Indonesia",
-    "url": "https://careers.datadoghq.com/detail/7131726/?gh_jid=7131726",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_6522720",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Georgia, USA, Remote; Tennessee, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/6522720/?gh_jid=6522720",
     "tags": [
       "Account Executive"
     ],
@@ -1170,13 +1092,78 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_7439145",
+    "id": "gh_datadog_8157360",
     "title": "Strategic Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Singapore, Singapore",
-    "url": "https://careers.datadoghq.com/detail/7439145/?gh_jid=7439145",
+    "location": "Florida, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_7131386",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "New York, New York, USA",
+    "url": "https://careers.datadoghq.com/detail/7131386/?gh_jid=7131386",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_8413335",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "27/11/2026"
+  },
+  {
+    "id": "gh_datadog_6522747",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Minnesota, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_7142205",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Seoul, South Korea",
+    "url": "https://careers.datadoghq.com/detail/7142205/?gh_jid=7142205",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_7055008",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Sao Paulo, Brazil",
+    "url": "https://careers.datadoghq.com/detail/7055008/?gh_jid=7055008",
     "tags": [
       "Account Executive"
     ],
@@ -1209,26 +1196,65 @@
     "first_seen": "07/11/2026"
   },
   {
-    "id": "gh_datadog_6522747",
+    "id": "gh_datadog_7131445",
     "title": "Strategic Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Minnesota, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/6522747/?gh_jid=6522747",
+    "location": "San Francisco, California, USA",
+    "url": "https://careers.datadoghq.com/detail/7131445/?gh_jid=7131445",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "06/10/2026"
+  },
+  {
+    "id": "gh_datadog_8419878",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Osaka, Japan",
+    "url": "https://careers.datadoghq.com/detail/8419878/?gh_jid=8419878",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "04/12/2026"
+  },
+  {
+    "id": "gh_datadog_8184643",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Bangalore, India",
+    "url": "https://careers.datadoghq.com/detail/8184643/?gh_jid=8184643",
     "tags": [
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_8157360",
+    "id": "gh_datadog_7439145",
     "title": "Strategic Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Florida, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360",
+    "location": "Singapore, Singapore",
+    "url": "https://careers.datadoghq.com/detail/7439145/?gh_jid=7439145",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_7131363",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "North Carolina, USA, Remote; South Carolina, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363",
     "tags": [
       "Account Executive"
     ],
@@ -1404,6 +1430,19 @@
     "first_seen": "28/09/2026"
   },
   {
+    "id": "gh_datadog_7453034",
+    "title": "Strategic Account Executive (SLED)",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Texas, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_datadog_6430945",
     "title": "Strategic Account Executive (SLED)",
     "company": "Datadog",
@@ -1424,19 +1463,6 @@
     "status": "open",
     "location": "Boston, Massachusetts, USA; New York, New York, USA",
     "url": "https://careers.datadoghq.com/detail/7314667/?gh_jid=7314667",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_7453034",
-    "title": "Strategic Account Executive (SLED)",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Texas, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034",
     "tags": [
       "Account Executive"
     ],
@@ -1829,19 +1855,6 @@
     "first_seen": "11/11/2026"
   },
   {
-    "id": "gh_stripe_7893199",
-    "title": "Account Executive, Cross Border China",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Singapore",
-    "url": "https://stripe.com/jobs/search?gh_jid=7893199",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_stripe_8201690",
     "title": "Account Executive, DACH, Commercial (Existing Business)",
     "company": "Stripe",
@@ -1849,6 +1862,19 @@
     "status": "open",
     "location": "Dublin or Germany (Berlin or Remote)",
     "url": "https://stripe.com/jobs/search?gh_jid=8201690",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_stripe_8079514",
+    "title": "Account Executive, Enterprise",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "London",
+    "url": "https://stripe.com/jobs/search?gh_jid=8079514",
     "tags": [
       "Account Executive"
     ],
@@ -1873,7 +1899,7 @@
     "company": "Stripe",
     "category": "cdi",
     "status": "open",
-    "location": "US-San Francisco, US-Seattle, US-West Coast (Remote)",
+    "location": "US-San Francisco",
     "url": "https://stripe.com/jobs/search?gh_jid=8107136",
     "tags": [
       "Account Executive"
@@ -1918,6 +1944,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_stripe_7930343",
+    "title": "Account Executive, Enterprise - Hunter",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "US-SF, US-Seattle, US-West-Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=7930343",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "24/11/2026"
   },
   {
     "id": "gh_stripe_8284970",
@@ -2141,19 +2180,6 @@
     "first_seen": "18/11/2026"
   },
   {
-    "id": "gh_stripe_8079514",
-    "title": "Account Executive, hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "London",
-    "url": "https://stripe.com/jobs/search?gh_jid=8079514",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_stripe_8349777",
     "title": "Account Executive, Large Users Platforms (China Market)",
     "company": "Stripe",
@@ -2256,19 +2282,6 @@
       "Account Executive"
     ],
     "first_seen": "02/11/2026"
-  },
-  {
-    "id": "gh_stripe_8330815",
-    "title": "Account Executive Platforms, Grower",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sydney Or Melbourne",
-    "url": "https://stripe.com/jobs/search?gh_jid=8330815",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "30/10/2026"
   },
   {
     "id": "gh_stripe_8274920",
@@ -2986,6 +2999,19 @@
     "first_seen": "29/10/2026"
   },
   {
+    "id": "gh_stripe_7893199",
+    "title": "Account Executive, Startup (China Market)",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Singapore",
+    "url": "https://stripe.com/jobs/search?gh_jid=7893199",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_stripe_8237540",
     "title": "Account Executive, Startup Platforms (Grower)",
     "company": "Stripe",
@@ -3194,30 +3220,17 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_stripe_8304836",
+    "id": "gh_stripe_8304841",
     "title": "Account Executive, Velocity Platforms (Hunter)",
     "company": "Stripe",
     "category": "cdi",
     "status": "open",
-    "location": "New York, NY",
-    "url": "https://stripe.com/jobs/search?gh_jid=8304836",
+    "location": "San Francisco, CA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8304841",
     "tags": [
       "Account Executive"
     ],
     "first_seen": "21/10/2026"
-  },
-  {
-    "id": "gh_stripe_8267839",
-    "title": "Account Executive, Velocity Platforms (Hunter)",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Chicago, IL; New York, NY; San Francisco, CA",
-    "url": "https://stripe.com/jobs/search?gh_jid=8267839",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "19/10/2026"
   },
   {
     "id": "gh_stripe_8267841",
@@ -3233,13 +3246,26 @@
     "first_seen": "19/10/2026"
   },
   {
-    "id": "gh_stripe_8304841",
+    "id": "gh_stripe_8267839",
     "title": "Account Executive, Velocity Platforms (Hunter)",
     "company": "Stripe",
     "category": "cdi",
     "status": "open",
-    "location": "San Francisco, CA",
-    "url": "https://stripe.com/jobs/search?gh_jid=8304841",
+    "location": "Chicago, IL; New York, NY; San Francisco, CA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8267839",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "19/10/2026"
+  },
+  {
+    "id": "gh_stripe_8304836",
+    "title": "Account Executive, Velocity Platforms (Hunter)",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "New York, NY",
+    "url": "https://stripe.com/jobs/search?gh_jid=8304836",
     "tags": [
       "Account Executive"
     ],
@@ -3339,19 +3365,6 @@
     "first_seen": "04/11/2026"
   },
   {
-    "id": "gh_stripe_8336023",
-    "title": "Enterprise Account Executive - Grower",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sydney Or Melbourne",
-    "url": "https://stripe.com/jobs/search?gh_jid=8336023",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "30/10/2026"
-  },
-  {
     "id": "gh_stripe_8330789",
     "title": "Enterprise Account Executive - Grower",
     "company": "Stripe",
@@ -3363,6 +3376,19 @@
       "Account Executive"
     ],
     "first_seen": "12/11/2026"
+  },
+  {
+    "id": "gh_stripe_8336023",
+    "title": "Enterprise Account Executive - Grower",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Sydney Or Melbourne",
+    "url": "https://stripe.com/jobs/search?gh_jid=8336023",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "30/10/2026"
   },
   {
     "id": "gh_stripe_8284968",
@@ -3721,6 +3747,19 @@
     "first_seen": "24/11/2026"
   },
   {
+    "id": "gh_stripe_7368924",
+    "title": "Sales Manager, Account Executives - Startups (Grower)",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "New York",
+    "url": "https://stripe.com/jobs/search?gh_jid=7368924",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_stripe_8198330",
     "title": "Senior Manager, Sales Development",
     "company": "Stripe",
@@ -3933,19 +3972,6 @@
     "first_seen": "06/11/2026"
   },
   {
-    "id": "gh_figma_5422236004",
-    "title": "Account Executive, Mid-Market",
-    "company": "Figma",
-    "category": "cdi",
-    "status": "open",
-    "location": "San Francisco, CA • New York, NY • United States",
-    "url": "https://boards.greenhouse.io/figma/jobs/5422236004?gh_jid=5422236004",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_figma_5364702004",
     "title": "Account Executive, Mid-Market (Berlin, Germany)",
     "company": "Figma",
@@ -3992,19 +4018,6 @@
     "status": "open",
     "location": "Paris, France",
     "url": "https://boards.greenhouse.io/figma/jobs/5844225004?gh_jid=5844225004",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_figma_6117206004",
-    "title": "Account Executive, Mid-Market (Sydney, Australia)",
-    "company": "Figma",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sydney, Australia",
-    "url": "https://boards.greenhouse.io/figma/jobs/6117206004?gh_jid=6117206004",
     "tags": [
       "Account Executive"
     ],
@@ -4314,19 +4327,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8917482002",
-    "title": "Business Development Representative",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "London, United Kingdom",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8917482002",
-    "tags": [
-      "BDR"
-    ],
-    "first_seen": "30/10/2026"
-  },
-  {
     "id": "gh_databricks_8958450002",
     "title": "Business Development Representative (Dutch-speaking)",
     "company": "Databricks",
@@ -4338,19 +4338,6 @@
       "BDR"
     ],
     "first_seen": "24/11/2026"
-  },
-  {
-    "id": "gh_databricks_8924302002",
-    "title": "Business Development Representative (German-speaking, DACH)",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Munich, Germany",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924302002",
-    "tags": [
-      "BDR"
-    ],
-    "first_seen": "30/10/2026"
   },
   {
     "id": "gh_databricks_8438948002",
@@ -4430,19 +4417,6 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_databricks_8908544002",
-    "title": "Emerging Enterprise Account Executive, France",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Paris, France",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8908544002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
   },
   {
     "id": "gh_databricks_8906591002",
@@ -4562,19 +4536,6 @@
     "first_seen": "14/10/2026"
   },
   {
-    "id": "gh_databricks_8903962002",
-    "title": "Enterprise Account Executive - Financial Services",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Toronto, Canada",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "04/11/2026"
-  },
-  {
     "id": "gh_databricks_8932854002",
     "title": "Enterprise Account Executive - Financial Services",
     "company": "Databricks",
@@ -4601,6 +4562,19 @@
     "first_seen": "19/10/2026"
   },
   {
+    "id": "gh_databricks_8903962002",
+    "title": "Enterprise Account Executive - Financial Services",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Toronto, Canada",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "04/11/2026"
+  },
+  {
     "id": "gh_databricks_8931447002",
     "title": "Enterprise Account Executive - FSI",
     "company": "Databricks",
@@ -4614,17 +4588,17 @@
     "first_seen": "24/11/2026"
   },
   {
-    "id": "gh_databricks_8925472002",
+    "id": "gh_databricks_8871484002",
     "title": "Enterprise Account Executive, Healthcare",
     "company": "Databricks",
     "category": "cdi",
     "status": "open",
-    "location": "Remote - California",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925472002",
+    "location": "Remote - Missouri; Remote - New York; Remote - Ohio; Remote - Pennsylvania",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8871484002",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "02/11/2026"
+    "first_seen": "12/10/2026"
   },
   {
     "id": "gh_databricks_8925467002",
@@ -4640,17 +4614,17 @@
     "first_seen": "02/11/2026"
   },
   {
-    "id": "gh_databricks_8871484002",
+    "id": "gh_databricks_8925472002",
     "title": "Enterprise Account Executive, Healthcare",
     "company": "Databricks",
     "category": "cdi",
     "status": "open",
-    "location": "Remote - Missouri; Remote - New York; Remote - Ohio; Remote - Pennsylvania",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8871484002",
+    "location": "Remote - California",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925472002",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "12/10/2026"
+    "first_seen": "02/11/2026"
   },
   {
     "id": "gh_databricks_8910864002",
@@ -4849,19 +4823,6 @@
     "first_seen": "16/10/2026"
   },
   {
-    "id": "gh_databricks_8766584002",
-    "title": "Named Core Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "San Francisco, California",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_databricks_8906055002",
     "title": "Named Core Account Executive",
     "company": "Databricks",
@@ -4873,6 +4834,19 @@
       "Account Executive"
     ],
     "first_seen": "28/10/2026"
+  },
+  {
+    "id": "gh_databricks_8766584002",
+    "title": "Named Core Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "San Francisco, California",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_databricks_8899912002",
@@ -4979,19 +4953,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8536436002",
-    "title": "Named Enterprise Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Stockholm, Sweden",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8536436002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_databricks_8968292002",
     "title": "Named Enterprise Account Executive",
     "company": "Databricks",
@@ -5003,6 +4964,19 @@
       "Account Executive"
     ],
     "first_seen": "03/12/2026"
+  },
+  {
+    "id": "gh_databricks_8536436002",
+    "title": "Named Enterprise Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Stockholm, Sweden",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8536436002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_databricks_8871486002",
@@ -5071,20 +5045,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8936930002",
-    "title": "Sales Leader, Commercial",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "United States",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936930002",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "11/11/2026"
-  },
-  {
     "id": "gh_databricks_8570009002",
     "title": "Sr. Counsel, Commercial (Healthcare & Life Sciences)",
     "company": "Databricks",
@@ -5125,19 +5085,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8927392002",
-    "title": "Startup Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "London, United Kingdom",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "19/11/2026"
-  },
-  {
     "id": "gh_databricks_8103500002",
     "title": "Startup Account Executive",
     "company": "Databricks",
@@ -5149,6 +5096,19 @@
       "Account Executive"
     ],
     "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_databricks_8927392002",
+    "title": "Startup Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "London, United Kingdom",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "19/11/2026"
   },
   {
     "id": "gh_databricks_8899929002",
@@ -5333,32 +5293,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8929498002",
-    "title": "Strategic Core Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Los Angeles, California; San Francisco, California; United States",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "09/11/2026"
-  },
-  {
-    "id": "gh_databricks_8878722002",
-    "title": "Strategic Core Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Herzliya, Israel",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878722002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "08/10/2026"
-  },
-  {
     "id": "gh_databricks_8895633002",
     "title": "Strategic Core Account Executive",
     "company": "Databricks",
@@ -5370,6 +5304,19 @@
       "Account Executive"
     ],
     "first_seen": "02/11/2026"
+  },
+  {
+    "id": "gh_databricks_8929498002",
+    "title": "Strategic Core Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Los Angeles, California; San Francisco, California; United States",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "09/11/2026"
   },
   {
     "id": "gh_databricks_8883463002",
@@ -5396,6 +5343,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_databricks_8878722002",
+    "title": "Strategic Core Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Herzliya, Israel",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878722002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "08/10/2026"
   },
   {
     "id": "gh_databricks_8903089002",
@@ -5606,19 +5566,6 @@
     "first_seen": "27/10/2026"
   },
   {
-    "id": "gh_databricks_8644185002",
-    "title": "Strategic DNB Hunter Account Executive (China)",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "China",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_databricks_8585188002",
     "title": "Strategic DNB Hunter Account Executive (China)",
     "company": "Databricks",
@@ -5626,6 +5573,19 @@
     "status": "open",
     "location": "Singapore",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585188002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_databricks_8644185002",
+    "title": "Strategic DNB Hunter Account Executive (China)",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "China",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
     "tags": [
       "Account Executive"
     ],
@@ -5656,6 +5616,19 @@
       "Account Executive"
     ],
     "first_seen": "04/11/2026"
+  },
+  {
+    "id": "gh_databricks_8958602002",
+    "title": "Strategic Enterprise Account Executive, DHS",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Remote - Washington D.C.",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "04/12/2026"
   },
   {
     "id": "gh_databricks_8902939002",
@@ -5762,19 +5735,6 @@
     "first_seen": "13/10/2026"
   },
   {
-    "id": "gh_cloudflare_7695702",
-    "title": "Account Executive, FedCiv",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/7695702?gh_jid=7695702",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_cloudflare_8398623",
     "title": "Account Executive Public Sector UKI Central Government",
     "company": "Cloudflare",
@@ -5812,6 +5772,19 @@
       "BDR"
     ],
     "first_seen": "16/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_7540853",
+    "title": "Business Development Representative",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/7540853?gh_jid=7540853",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "18/11/2026"
   },
   {
     "id": "gh_cloudflare_8415455",
@@ -6090,19 +6063,6 @@
     "first_seen": "26/11/2026"
   },
   {
-    "id": "gh_cloudflare_8417981",
-    "title": "Enterprise Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Distributed",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/11/2026"
-  },
-  {
     "id": "gh_cloudflare_8417979",
     "title": "Enterprise Account Executive",
     "company": "Cloudflare",
@@ -6129,6 +6089,19 @@
     "first_seen": "26/11/2026"
   },
   {
+    "id": "gh_cloudflare_8417981",
+    "title": "Enterprise Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Distributed",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/11/2026"
+  },
+  {
     "id": "gh_cloudflare_8417970",
     "title": "Enterprise Account Executive",
     "company": "Cloudflare",
@@ -6142,19 +6115,6 @@
     "first_seen": "26/11/2026"
   },
   {
-    "id": "gh_cloudflare_8417967",
-    "title": "Enterprise Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/11/2026"
-  },
-  {
     "id": "gh_cloudflare_8417984",
     "title": "Enterprise Account Executive",
     "company": "Cloudflare",
@@ -6162,6 +6122,19 @@
     "status": "open",
     "location": "Distributed",
     "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8417967",
+    "title": "Enterprise Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
     "tags": [
       "Account Executive"
     ],
@@ -6194,17 +6167,17 @@
     "first_seen": "02/11/2026"
   },
   {
-    "id": "gh_cloudflare_8378851",
+    "id": "gh_cloudflare_8304855",
     "title": "Enterprise Account Executive, Thailand",
     "company": "Cloudflare",
     "category": "cdi",
     "status": "open",
     "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8378851?gh_jid=8378851",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8304855?gh_jid=8304855",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "12/11/2026"
+    "first_seen": "21/10/2026"
   },
   {
     "id": "gh_cloudflare_8392327",
@@ -6218,71 +6191,6 @@
       "Account Executive"
     ],
     "first_seen": "30/11/2026"
-  },
-  {
-    "id": "gh_cloudflare_8324958",
-    "title": "Federal Account Executive, DHS",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324958?gh_jid=8324958",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_8324955",
-    "title": "Federal Account Executive, HHS",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324955?gh_jid=8324955",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_8324969",
-    "title": "Federal Account Executive, SSA",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324969?gh_jid=8324969",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_8324952",
-    "title": "Federal Account Executive, Treasury",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324952?gh_jid=8324952",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_8324972",
-    "title": "Federal Account Executive, USPS",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324972?gh_jid=8324972",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
   },
   {
     "id": "gh_cloudflare_8317920",
@@ -6433,17 +6341,17 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_cloudflare_8378849",
+    "id": "gh_cloudflare_7783835",
     "title": "Named Account Executive, Thailand",
     "company": "Cloudflare",
     "category": "cdi",
     "status": "open",
     "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8378849?gh_jid=8378849",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/7783835?gh_jid=7783835",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "12/11/2026"
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_cloudflare_8392326",
@@ -6799,19 +6707,6 @@
     "first_seen": "12/10/2026"
   },
   {
-    "id": "gh_cloudflare_8233692",
-    "title": "Senior Majors Account Executive (IBM), New York",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8233692?gh_jid=8233692",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_cloudflare_8274112",
     "title": "Senior Majors Account Executive (Meta) - San Francisco/Bay Area",
     "company": "Cloudflare",
@@ -6877,19 +6772,6 @@
     "first_seen": "18/11/2026"
   },
   {
-    "id": "gh_cloudflare_7747326",
-    "title": "Senior Majors Account Executive, New York",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/7747326?gh_jid=7747326",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_cloudflare_8327958",
     "title": "Senior Majors Account Executive - Phoenix",
     "company": "Cloudflare",
@@ -6941,19 +6823,6 @@
       "B2B SaaS"
     ],
     "first_seen": "19/11/2026"
-  },
-  {
-    "id": "gh_cloudflare_8180521",
-    "title": "Senior Named Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8180521?gh_jid=8180521",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_cloudflare_8379711",
@@ -7229,19 +7098,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_cloudflare_8405075",
-    "title": "Senior Named Account Executive, Melbourne",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8405075?gh_jid=8405075",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "25/11/2026"
-  },
-  {
     "id": "gh_cloudflare_8127559",
     "title": "Senior Named Account Executive, Mumbai",
     "company": "Cloudflare",
@@ -7394,20 +7250,6 @@
     "url": "https://boards.greenhouse.io/cloudflare/jobs/8179405?gh_jid=8179405",
     "tags": [
       "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_cloudflare_7981489",
-    "title": "Senior Partner Account Manager, Japan (Based in Tokyo)",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/7981489?gh_jid=7981489",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
     ],
     "first_seen": "28/09/2026"
   },
@@ -7845,19 +7687,6 @@
     "first_seen": "10/11/2026"
   },
   {
-    "id": "gh_cloudflare_8109271",
-    "title": "Territory Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_cloudflare_8384276",
     "title": "Territory Account Executive",
     "company": "Cloudflare",
@@ -7869,6 +7698,19 @@
       "Account Executive"
     ],
     "first_seen": "13/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8109271",
+    "title": "Territory Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_cloudflare_6528593",
@@ -8092,19 +7934,6 @@
     "first_seen": "09/11/2026"
   },
   {
-    "id": "gh_gitlab_8887265002",
-    "title": "Commercial Account Executive - Australia",
-    "company": "GitLab",
-    "category": "cdi",
-    "status": "open",
-    "location": "Remote, Australia",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8887265002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "16/10/2026"
-  },
-  {
     "id": "gh_gitlab_8921443002",
     "title": "Commercial Account Executive, Belux",
     "company": "GitLab",
@@ -8142,6 +7971,19 @@
       "Account Executive"
     ],
     "first_seen": "24/11/2026"
+  },
+  {
+    "id": "gh_gitlab_8962373002",
+    "title": "Commercial Account Executive, Named - East",
+    "company": "GitLab",
+    "category": "cdi",
+    "status": "open",
+    "location": "Remote, United States",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962373002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "04/12/2026"
   },
   {
     "id": "gh_gitlab_8592555002",
@@ -8257,20 +8099,6 @@
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860271002",
     "tags": [
       "Account Executive"
-    ],
-    "first_seen": "02/10/2026"
-  },
-  {
-    "id": "gh_gitlab_8860281002",
-    "title": "Major Account Manager, Sweden",
-    "company": "GitLab",
-    "category": "cdi",
-    "status": "open",
-    "location": "Remote, Sweden",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860281002",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
     ],
     "first_seen": "02/10/2026"
   },
@@ -8902,6 +8730,295 @@
     "first_seen": "21/11/2026"
   },
   {
+    "id": "gh_stripe_8330815",
+    "title": "Account Executive Platforms, Grower",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Sydney Or Melbourne",
+    "url": "https://stripe.com/jobs/search?gh_jid=8330815",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "30/10/2026"
+  },
+  {
+    "id": "gh_figma_5422236004",
+    "title": "Account Executive, Mid-Market",
+    "company": "Figma",
+    "category": "cdi",
+    "status": "closed",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "url": "https://boards.greenhouse.io/figma/jobs/5422236004?gh_jid=5422236004",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_figma_6117206004",
+    "title": "Account Executive, Mid-Market (Sydney, Australia)",
+    "company": "Figma",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Sydney, Australia",
+    "url": "https://boards.greenhouse.io/figma/jobs/6117206004?gh_jid=6117206004",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_databricks_8917482002",
+    "title": "Business Development Representative",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "closed",
+    "location": "London, United Kingdom",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8917482002",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "30/10/2026"
+  },
+  {
+    "id": "gh_databricks_8924302002",
+    "title": "Business Development Representative (German-speaking, DACH)",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Munich, Germany",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924302002",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "30/10/2026"
+  },
+  {
+    "id": "gh_databricks_8908544002",
+    "title": "Emerging Enterprise Account Executive, France",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Paris, France",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8908544002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_databricks_8936930002",
+    "title": "Sales Leader, Commercial",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "closed",
+    "location": "United States",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936930002",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "11/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_7695702",
+    "title": "Account Executive, FedCiv",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/7695702?gh_jid=7695702",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8378851",
+    "title": "Enterprise Account Executive, Thailand",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8378851?gh_jid=8378851",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "12/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8324958",
+    "title": "Federal Account Executive, DHS",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324958?gh_jid=8324958",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_8324955",
+    "title": "Federal Account Executive, HHS",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324955?gh_jid=8324955",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_8324969",
+    "title": "Federal Account Executive, SSA",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324969?gh_jid=8324969",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_8324952",
+    "title": "Federal Account Executive, Treasury",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324952?gh_jid=8324952",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_8324972",
+    "title": "Federal Account Executive, USPS",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324972?gh_jid=8324972",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_8378849",
+    "title": "Named Account Executive, Thailand",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8378849?gh_jid=8378849",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "12/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8233692",
+    "title": "Senior Majors Account Executive (IBM), New York",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8233692?gh_jid=8233692",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_7747326",
+    "title": "Senior Majors Account Executive, New York",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/7747326?gh_jid=7747326",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8180521",
+    "title": "Senior Named Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8180521?gh_jid=8180521",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8405075",
+    "title": "Senior Named Account Executive, Melbourne",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8405075?gh_jid=8405075",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "25/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_7981489",
+    "title": "Senior Partner Account Manager, Japan (Based in Tokyo)",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/7981489?gh_jid=7981489",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_gitlab_8887265002",
+    "title": "Commercial Account Executive - Australia",
+    "company": "GitLab",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Remote, Australia",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8887265002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "16/10/2026"
+  },
+  {
+    "id": "gh_gitlab_8860281002",
+    "title": "Major Account Manager, Sweden",
+    "company": "GitLab",
+    "category": "cdi",
+    "status": "closed",
+    "location": "Remote, Sweden",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860281002",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "02/10/2026"
+  },
+  {
     "id": "gh_datadog_8222279",
     "title": "Customer Success Associate (Commercial Accounts)",
     "company": "Datadog",
@@ -9045,19 +9162,6 @@
       "B2B SaaS"
     ],
     "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_stripe_7930343",
-    "title": "Account Executive, Enterprise - Hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "closed",
-    "location": "US-SF, US-Seattle, US-West-Remote",
-    "url": "https://stripe.com/jobs/search?gh_jid=7930343",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "24/11/2026"
   },
   {
     "id": "gh_stripe_8354752",
@@ -9928,19 +10032,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_cloudflare_7540853",
-    "title": "Business Development Representative",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "closed",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/7540853?gh_jid=7540853",
-    "tags": [
-      "BDR"
-    ],
-    "first_seen": "18/11/2026"
-  },
-  {
     "id": "gh_databricks_8441865002",
     "title": "Core Account Executive - Public Sector",
     "company": "Databricks",
@@ -10650,32 +10741,6 @@
       "Account Executive"
     ],
     "first_seen": "08/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_8304855",
-    "title": "Enterprise Account Executive, Thailand",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "closed",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8304855?gh_jid=8304855",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "21/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_7783835",
-    "title": "Named Account Executive, Thailand",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "closed",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/7783835?gh_jid=7783835",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_cloudflare_8226000",
@@ -12662,19 +12727,6 @@
     "status": "closed",
     "location": "Sweden",
     "url": "https://stripe.com/jobs/search?gh_jid=8114402",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_stripe_7368924",
-    "title": "Sales Manager, Account Executives - Startups (Grower)",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "closed",
-    "location": "New York",
-    "url": "https://stripe.com/jobs/search?gh_jid=7368924",
     "tags": [
       "Account Executive"
     ],
