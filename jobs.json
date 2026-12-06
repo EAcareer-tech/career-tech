@@ -5735,6 +5735,19 @@
     "first_seen": "19/11/2026"
   },
   {
+    "id": "gh_cloudflare_8288902",
+    "title": "Business Development Representative",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "16/10/2026"
+  },
+  {
     "id": "gh_cloudflare_8415455",
     "title": "Business Development Representative",
     "company": "Cloudflare",
@@ -5759,19 +5772,6 @@
       "BDR"
     ],
     "first_seen": "18/11/2026"
-  },
-  {
-    "id": "gh_cloudflare_8288902",
-    "title": "Business Development Representative",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
-    "tags": [
-      "BDR"
-    ],
-    "first_seen": "16/10/2026"
   },
   {
     "id": "gh_cloudflare_6696709",
@@ -5820,6 +5820,19 @@
     "status": "open",
     "location": "Hybrid",
     "url": "https://boards.greenhouse.io/cloudflare/jobs/7991345?gh_jid=7991345",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8143252",
+    "title": "Business Development Representative (Cantonese Speaking)",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8143252?gh_jid=8143252",
     "tags": [
       "BDR"
     ],
@@ -6024,13 +6037,13 @@
     "first_seen": "05/10/2026"
   },
   {
-    "id": "gh_cloudflare_8417979",
+    "id": "gh_cloudflare_8417977",
     "title": "Enterprise Account Executive",
     "company": "Cloudflare",
     "category": "cdi",
     "status": "open",
     "location": "Distributed",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
     "tags": [
       "Account Executive"
     ],
@@ -6050,6 +6063,19 @@
     "first_seen": "26/11/2026"
   },
   {
+    "id": "gh_cloudflare_8417979",
+    "title": "Enterprise Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Distributed",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/11/2026"
+  },
+  {
     "id": "gh_cloudflare_8417981",
     "title": "Enterprise Account Executive",
     "company": "Cloudflare",
@@ -6057,32 +6083,6 @@
     "status": "open",
     "location": "Distributed",
     "url": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/11/2026"
-  },
-  {
-    "id": "gh_cloudflare_8417977",
-    "title": "Enterprise Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Distributed",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/11/2026"
-  },
-  {
-    "id": "gh_cloudflare_8417984",
-    "title": "Enterprise Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Distributed",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
     "tags": [
       "Account Executive"
     ],
@@ -6109,6 +6109,19 @@
     "status": "open",
     "location": "Hybrid",
     "url": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8417984",
+    "title": "Enterprise Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Distributed",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
     "tags": [
       "Account Executive"
     ],
@@ -6825,19 +6838,6 @@
     "first_seen": "30/11/2026"
   },
   {
-    "id": "gh_cloudflare_8089141",
-    "title": "Senior Named Account Executive (AI & Digital Natives)",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_cloudflare_8275432",
     "title": "Senior Named Account Executive (AI & Digital Natives)",
     "company": "Cloudflare",
@@ -6849,6 +6849,19 @@
       "Account Executive"
     ],
     "first_seen": "14/10/2026"
+  },
+  {
+    "id": "gh_cloudflare_8089141",
+    "title": "Senior Named Account Executive (AI & Digital Natives)",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_cloudflare_8169785",
@@ -7593,20 +7606,6 @@
     "first_seen": "30/11/2026"
   },
   {
-    "id": "gh_cloudflare_8395178",
-    "title": "Technical Account Manager",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8395178?gh_jid=8395178",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "18/11/2026"
-  },
-  {
     "id": "gh_cloudflare_8220734",
     "title": "Technical Account Manager",
     "company": "Cloudflare",
@@ -7619,6 +7618,20 @@
       "B2B SaaS"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8395178",
+    "title": "Technical Account Manager",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8395178?gh_jid=8395178",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "18/11/2026"
   },
   {
     "id": "gh_cloudflare_8245695",
@@ -7635,19 +7648,6 @@
     "first_seen": "10/11/2026"
   },
   {
-    "id": "gh_cloudflare_8384276",
-    "title": "Territory Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "13/11/2026"
-  },
-  {
     "id": "gh_cloudflare_8109271",
     "title": "Territory Account Executive",
     "company": "Cloudflare",
@@ -7659,6 +7659,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8384276",
+    "title": "Territory Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "13/11/2026"
   },
   {
     "id": "gh_cloudflare_6528593",
@@ -11977,19 +11990,6 @@
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8770530002",
     "tags": [
       "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_cloudflare_8143252",
-    "title": "Business Development Representative (Cantonese Speaking)",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "closed",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8143252?gh_jid=8143252",
-    "tags": [
-      "BDR"
     ],
     "first_seen": "28/09/2026"
   },
