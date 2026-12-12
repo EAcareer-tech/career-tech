@@ -1669,19 +1669,6 @@
     "first_seen": "09/12/2026"
   },
   {
-    "id": "gh_stripe_8138044",
-    "title": "Account Executive, AI Sales",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "San Francisco, CA",
-    "url": "https://stripe.com/jobs/search?gh_jid=8138044",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_stripe_8332467",
     "title": "Account Executive, AI Sales",
     "company": "Stripe",
@@ -1693,6 +1680,19 @@
       "Account Executive"
     ],
     "first_seen": "06/11/2026"
+  },
+  {
+    "id": "gh_stripe_8138044",
+    "title": "Account Executive, AI Sales",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "San Francisco, CA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8138044",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_stripe_8274927",
@@ -1903,19 +1903,6 @@
     "first_seen": "23/10/2026"
   },
   {
-    "id": "gh_stripe_7930343",
-    "title": "Account Executive, Enterprise - Hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "US-SF, US-Seattle, US-West-Remote",
-    "url": "https://stripe.com/jobs/search?gh_jid=7930343",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "24/11/2026"
-  },
-  {
     "id": "gh_stripe_8110261",
     "title": "Account Executive, Enterprise - Hunter",
     "company": "Stripe",
@@ -1927,6 +1914,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_stripe_7930343",
+    "title": "Account Executive, Enterprise - Hunter",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "US-SF, US-Seattle, US-West-Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=7930343",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "24/11/2026"
   },
   {
     "id": "gh_stripe_7825578",
@@ -2358,19 +2358,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_stripe_8412977",
-    "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "NYC, SF",
-    "url": "https://stripe.com/jobs/search?gh_jid=8412977",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "25/11/2026"
-  },
-  {
     "id": "gh_stripe_8412983",
     "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
     "company": "Stripe",
@@ -2384,17 +2371,17 @@
     "first_seen": "25/11/2026"
   },
   {
-    "id": "gh_stripe_8181024",
-    "title": "Account Executive Product - Fraud & Risk",
+    "id": "gh_stripe_8412977",
+    "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
     "company": "Stripe",
     "category": "cdi",
     "status": "open",
-    "location": "Chicago, Seattle, NYC, San Francisco, Remote",
-    "url": "https://stripe.com/jobs/search?gh_jid=8181024",
+    "location": "NYC, SF",
+    "url": "https://stripe.com/jobs/search?gh_jid=8412977",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "28/09/2026"
+    "first_seen": "25/11/2026"
   },
   {
     "id": "gh_stripe_8271657",
@@ -2408,6 +2395,19 @@
       "Account Executive"
     ],
     "first_seen": "14/10/2026"
+  },
+  {
+    "id": "gh_stripe_8181024",
+    "title": "Account Executive Product - Fraud & Risk",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Chicago, Seattle, NYC, San Francisco, Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=8181024",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_stripe_8355353",
@@ -2618,19 +2618,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_stripe_8190042",
-    "title": "Account Executive, Product Sales, Metronome",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "US-NYC",
-    "url": "https://stripe.com/jobs/search?gh_jid=8190042",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_stripe_8154295",
     "title": "Account Executive, Product Sales, Metronome",
     "company": "Stripe",
@@ -2642,6 +2629,19 @@
       "Account Executive"
     ],
     "first_seen": "29/10/2026"
+  },
+  {
+    "id": "gh_stripe_8190042",
+    "title": "Account Executive, Product Sales, Metronome",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "US-NYC",
+    "url": "https://stripe.com/jobs/search?gh_jid=8190042",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_stripe_8029043",
@@ -2800,19 +2800,6 @@
     "first_seen": "17/11/2026"
   },
   {
-    "id": "gh_stripe_8330808",
-    "title": "Account Executive, SMB Hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sydney Or Mebourne",
-    "url": "https://stripe.com/jobs/search?gh_jid=8330808",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "03/12/2026"
-  },
-  {
     "id": "gh_stripe_8287918",
     "title": "Account Executive, SMB Hunter",
     "company": "Stripe",
@@ -2824,6 +2811,19 @@
       "Account Executive"
     ],
     "first_seen": "09/11/2026"
+  },
+  {
+    "id": "gh_stripe_8330808",
+    "title": "Account Executive, SMB Hunter",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Sydney Or Mebourne",
+    "url": "https://stripe.com/jobs/search?gh_jid=8330808",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "03/12/2026"
   },
   {
     "id": "gh_stripe_8280264",
@@ -3112,19 +3112,6 @@
     "first_seen": "19/10/2026"
   },
   {
-    "id": "gh_stripe_8304836",
-    "title": "Account Executive, Velocity Platforms (Hunter)",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "New York, NY",
-    "url": "https://stripe.com/jobs/search?gh_jid=8304836",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "21/10/2026"
-  },
-  {
     "id": "gh_stripe_8267839",
     "title": "Account Executive, Velocity Platforms (Hunter)",
     "company": "Stripe",
@@ -3145,6 +3132,19 @@
     "status": "open",
     "location": "San Francisco, CA",
     "url": "https://stripe.com/jobs/search?gh_jid=8304841",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "21/10/2026"
+  },
+  {
+    "id": "gh_stripe_8304836",
+    "title": "Account Executive, Velocity Platforms (Hunter)",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "New York, NY",
+    "url": "https://stripe.com/jobs/search?gh_jid=8304836",
     "tags": [
       "Account Executive"
     ],
@@ -4153,17 +4153,17 @@
     "first_seen": "29/10/2026"
   },
   {
-    "id": "gh_databricks_8423167002",
+    "id": "gh_databricks_8949593002",
     "title": "Business Development Representative",
     "company": "Databricks",
     "category": "cdi",
     "status": "open",
-    "location": "Washington, D.C.",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002",
+    "location": "Sydney, Australia",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8949593002",
     "tags": [
       "BDR"
     ],
-    "first_seen": "28/09/2026"
+    "first_seen": "19/11/2026"
   },
   {
     "id": "gh_databricks_8423165002",
@@ -4179,17 +4179,17 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8949593002",
+    "id": "gh_databricks_8423167002",
     "title": "Business Development Representative",
     "company": "Databricks",
     "category": "cdi",
     "status": "open",
-    "location": "Sydney, Australia",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8949593002",
+    "location": "Washington, D.C.",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002",
     "tags": [
       "BDR"
     ],
-    "first_seen": "19/11/2026"
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_databricks_8958450002",
@@ -4544,19 +4544,6 @@
     "first_seen": "12/10/2026"
   },
   {
-    "id": "gh_databricks_8294402002",
-    "title": "Enterprise Account Executive - Hunter (New Logo)",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Japan",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "09/12/2026"
-  },
-  {
     "id": "gh_databricks_8910864002",
     "title": "Enterprise Account Executive - Hunter (New Logo)",
     "company": "Databricks",
@@ -4568,6 +4555,19 @@
       "Account Executive"
     ],
     "first_seen": "01/11/2026"
+  },
+  {
+    "id": "gh_databricks_8294402002",
+    "title": "Enterprise Account Executive - Hunter (New Logo)",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Japan",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "09/12/2026"
   },
   {
     "id": "gh_databricks_8452487002",
@@ -4963,19 +4963,6 @@
     "first_seen": "05/10/2026"
   },
   {
-    "id": "gh_databricks_8103500002",
-    "title": "Startup Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Chicago, Illinois; Denver, Colorado; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/10/2026"
-  },
-  {
     "id": "gh_databricks_8927392002",
     "title": "Startup Account Executive",
     "company": "Databricks",
@@ -4987,6 +4974,19 @@
       "Account Executive"
     ],
     "first_seen": "19/11/2026"
+  },
+  {
+    "id": "gh_databricks_8103500002",
+    "title": "Startup Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Chicago, Illinois; Denver, Colorado; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/10/2026"
   },
   {
     "id": "gh_databricks_8899929002",
@@ -5028,19 +5028,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8929492002",
-    "title": "Strategic Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Melbourne, Australia",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "04/11/2026"
-  },
-  {
     "id": "gh_databricks_8815165002",
     "title": "Strategic Account Executive",
     "company": "Databricks",
@@ -5052,6 +5039,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_databricks_8929492002",
+    "title": "Strategic Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Melbourne, Australia",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "04/11/2026"
   },
   {
     "id": "gh_databricks_8845180002",
@@ -5444,19 +5444,6 @@
     "first_seen": "27/10/2026"
   },
   {
-    "id": "gh_databricks_8644185002",
-    "title": "Strategic DNB Hunter Account Executive (China)",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "China",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_databricks_8585188002",
     "title": "Strategic DNB Hunter Account Executive (China)",
     "company": "Databricks",
@@ -5470,17 +5457,17 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_databricks_8956726002",
-    "title": "Strategic Enterprise Account Executive",
+    "id": "gh_databricks_8644185002",
+    "title": "Strategic DNB Hunter Account Executive (China)",
     "company": "Databricks",
     "category": "cdi",
     "status": "open",
-    "location": "Remote - Ohio",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002",
+    "location": "China",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "07/12/2026"
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_databricks_8910840002",
@@ -5494,6 +5481,19 @@
       "Account Executive"
     ],
     "first_seen": "28/10/2026"
+  },
+  {
+    "id": "gh_databricks_8956726002",
+    "title": "Strategic Enterprise Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Remote - Ohio",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "07/12/2026"
   },
   {
     "id": "gh_databricks_8870940002",
@@ -5587,19 +5587,6 @@
     "first_seen": "04/12/2026"
   },
   {
-    "id": "gh_databricks_8880400002",
-    "title": "Strategic Hunter Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Australian Capital Territory, Australia",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "12/10/2026"
-  },
-  {
     "id": "gh_databricks_8737167002",
     "title": "Strategic Hunter Account Executive",
     "company": "Databricks",
@@ -5611,6 +5598,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_databricks_8880400002",
+    "title": "Strategic Hunter Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Australian Capital Territory, Australia",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "12/10/2026"
   },
   {
     "id": "gh_databricks_8885667002",
@@ -5691,19 +5691,6 @@
     "first_seen": "07/12/2026"
   },
   {
-    "id": "gh_cloudflare_8288902",
-    "title": "Business Development Representative",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
-    "tags": [
-      "BDR"
-    ],
-    "first_seen": "16/10/2026"
-  },
-  {
     "id": "gh_cloudflare_8415455",
     "title": "Business Development Representative",
     "company": "Cloudflare",
@@ -5715,6 +5702,19 @@
       "BDR"
     ],
     "first_seen": "01/12/2026"
+  },
+  {
+    "id": "gh_cloudflare_8288902",
+    "title": "Business Development Representative",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "16/10/2026"
   },
   {
     "id": "gh_cloudflare_6696709",
@@ -6005,20 +6005,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_cloudflare_8444213",
-    "title": "Director, Growth Sales (AI & Digital Natives)",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "08/12/2026"
-  },
-  {
     "id": "gh_cloudflare_8383781",
     "title": "Director, Growth Sales (AI & Digital Natives)",
     "company": "Cloudflare",
@@ -6033,6 +6019,20 @@
     "first_seen": "14/11/2026"
   },
   {
+    "id": "gh_cloudflare_8444213",
+    "title": "Director, Growth Sales (AI & Digital Natives)",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "08/12/2026"
+  },
+  {
     "id": "gh_cloudflare_8243255",
     "title": "Director, Growth Sales (AI & Digital Natives)",
     "company": "Cloudflare",
@@ -6045,19 +6045,6 @@
       "B2B SaaS"
     ],
     "first_seen": "05/10/2026"
-  },
-  {
-    "id": "gh_cloudflare_8417977",
-    "title": "Enterprise Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Distributed",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "26/11/2026"
   },
   {
     "id": "gh_cloudflare_8417981",
@@ -6093,6 +6080,19 @@
     "status": "open",
     "location": "Distributed",
     "url": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "26/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8417977",
+    "title": "Enterprise Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Distributed",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
     "tags": [
       "Account Executive"
     ],
@@ -6874,19 +6874,6 @@
     "first_seen": "30/11/2026"
   },
   {
-    "id": "gh_cloudflare_8275432",
-    "title": "Senior Named Account Executive (AI & Digital Natives)",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Distributed",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8275432?gh_jid=8275432",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "14/10/2026"
-  },
-  {
     "id": "gh_cloudflare_8089141",
     "title": "Senior Named Account Executive (AI & Digital Natives)",
     "company": "Cloudflare",
@@ -6898,6 +6885,19 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_cloudflare_8275432",
+    "title": "Senior Named Account Executive (AI & Digital Natives)",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Distributed",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8275432?gh_jid=8275432",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "14/10/2026"
   },
   {
     "id": "gh_cloudflare_8169785",
@@ -7670,19 +7670,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_cloudflare_8109271",
-    "title": "Territory Account Executive",
-    "company": "Cloudflare",
-    "category": "cdi",
-    "status": "open",
-    "location": "Hybrid",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_cloudflare_8384276",
     "title": "Territory Account Executive",
     "company": "Cloudflare",
@@ -7694,6 +7681,19 @@
       "Account Executive"
     ],
     "first_seen": "13/11/2026"
+  },
+  {
+    "id": "gh_cloudflare_8109271",
+    "title": "Territory Account Executive",
+    "company": "Cloudflare",
+    "category": "cdi",
+    "status": "open",
+    "location": "Hybrid",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_cloudflare_6528593",
