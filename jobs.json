@@ -11405,20 +11405,6 @@
     "first_seen": "16/10/2026"
   },
   {
-    "id": "gh_stripe_7930343",
-    "source_key": "gh_stripe",
-    "title": "Account Executive, Enterprise - Hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "US-SF, US-Seattle, US-West-Remote",
-    "url": "https://stripe.com/jobs/search?gh_jid=7930343",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "24/11/2026"
-  },
-  {
     "id": "gh_stripe_8110261",
     "source_key": "gh_stripe",
     "title": "Account Executive, Enterprise - Hunter",
@@ -11431,6 +11417,20 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_stripe_7930343",
+    "source_key": "gh_stripe",
+    "title": "Account Executive, Enterprise - Hunter",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "US-SF, US-Seattle, US-West-Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=7930343",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "24/11/2026"
   },
   {
     "id": "gh_stripe_7825578",
@@ -11981,20 +11981,6 @@
     "first_seen": "25/11/2026"
   },
   {
-    "id": "gh_stripe_8181024",
-    "source_key": "gh_stripe",
-    "title": "Account Executive Product - Fraud & Risk",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Chicago, Seattle, NYC, San Francisco, Remote",
-    "url": "https://stripe.com/jobs/search?gh_jid=8181024",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_stripe_8271657",
     "source_key": "gh_stripe",
     "title": "Account Executive Product - Fraud & Risk",
@@ -12007,6 +11993,20 @@
       "Account Executive"
     ],
     "first_seen": "14/10/2026"
+  },
+  {
+    "id": "gh_stripe_8181024",
+    "source_key": "gh_stripe",
+    "title": "Account Executive Product - Fraud & Risk",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Chicago, Seattle, NYC, San Francisco, Remote",
+    "url": "https://stripe.com/jobs/search?gh_jid=8181024",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_stripe_8355353",
@@ -12415,20 +12415,6 @@
     "first_seen": "17/11/2026"
   },
   {
-    "id": "gh_stripe_8330808",
-    "source_key": "gh_stripe",
-    "title": "Account Executive, SMB Hunter",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sydney Or Mebourne",
-    "url": "https://stripe.com/jobs/search?gh_jid=8330808",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "03/12/2026"
-  },
-  {
     "id": "gh_stripe_8287918",
     "source_key": "gh_stripe",
     "title": "Account Executive, SMB Hunter",
@@ -12441,6 +12427,20 @@
       "Account Executive"
     ],
     "first_seen": "09/11/2026"
+  },
+  {
+    "id": "gh_stripe_8330808",
+    "source_key": "gh_stripe",
+    "title": "Account Executive, SMB Hunter",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Sydney Or Mebourne",
+    "url": "https://stripe.com/jobs/search?gh_jid=8330808",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "03/12/2026"
   },
   {
     "id": "gh_stripe_8280264",
@@ -12723,18 +12723,18 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_stripe_8304836",
+    "id": "gh_stripe_8267839",
     "source_key": "gh_stripe",
     "title": "Account Executive, Velocity Platforms (Hunter)",
     "company": "Stripe",
     "category": "cdi",
     "status": "open",
-    "location": "New York, NY",
-    "url": "https://stripe.com/jobs/search?gh_jid=8304836",
+    "location": "Chicago, IL; New York, NY; San Francisco, CA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8267839",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "21/10/2026"
+    "first_seen": "19/10/2026"
   },
   {
     "id": "gh_stripe_8304841",
@@ -12751,18 +12751,18 @@
     "first_seen": "21/10/2026"
   },
   {
-    "id": "gh_stripe_8267839",
+    "id": "gh_stripe_8304836",
     "source_key": "gh_stripe",
     "title": "Account Executive, Velocity Platforms (Hunter)",
     "company": "Stripe",
     "category": "cdi",
     "status": "open",
-    "location": "Chicago, IL; New York, NY; San Francisco, CA",
-    "url": "https://stripe.com/jobs/search?gh_jid=8267839",
+    "location": "New York, NY",
+    "url": "https://stripe.com/jobs/search?gh_jid=8304836",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "19/10/2026"
+    "first_seen": "21/10/2026"
   },
   {
     "id": "gh_stripe_8267841",
@@ -12822,21 +12822,6 @@
     "first_seen": "15/12/2026"
   },
   {
-    "id": "gh_stripe_8237366",
-    "source_key": "gh_stripe",
-    "title": "Customer Success Manager, Revenue Suite",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Chicago",
-    "url": "https://stripe.com/jobs/search?gh_jid=8237366",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "20/12/2026"
-  },
-  {
     "id": "gh_stripe_8052814",
     "source_key": "gh_stripe",
     "title": "Customer Success Manager, Revenue Suite",
@@ -12845,6 +12830,21 @@
     "status": "open",
     "location": "San Francisco, CA; Chicago, IL; Seattle, WA; New York, NY",
     "url": "https://stripe.com/jobs/search?gh_jid=8052814",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "20/12/2026"
+  },
+  {
+    "id": "gh_stripe_8237366",
+    "source_key": "gh_stripe",
+    "title": "Customer Success Manager, Revenue Suite",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Chicago",
+    "url": "https://stripe.com/jobs/search?gh_jid=8237366",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
@@ -13227,21 +13227,6 @@
     "first_seen": "17/11/2026"
   },
   {
-    "id": "gh_stripe_8209647",
-    "source_key": "gh_stripe",
-    "title": "Large User Sales Managers, Platform Partnerships",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "New York, NY; Chicago, IL or San Francisco, CA",
-    "url": "https://stripe.com/jobs/search?gh_jid=8209647",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "20/12/2026"
-  },
-  {
     "id": "gh_stripe_8368638",
     "source_key": "gh_stripe",
     "title": "Large User Sales Managers, Platform Partnerships",
@@ -13250,6 +13235,21 @@
     "status": "open",
     "location": "New York, NY; Chicago, IL or San Francisco, CA",
     "url": "https://stripe.com/jobs/search?gh_jid=8368638",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "20/12/2026"
+  },
+  {
+    "id": "gh_stripe_8209647",
+    "source_key": "gh_stripe",
+    "title": "Large User Sales Managers, Platform Partnerships",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "New York, NY; Chicago, IL or San Francisco, CA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8209647",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
@@ -13805,21 +13805,6 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_stripe_8384777",
-    "source_key": "gh_stripe",
-    "title": "Technical Account Manager",
-    "company": "Stripe",
-    "category": "cdi",
-    "status": "open",
-    "location": "Sydney",
-    "url": "https://stripe.com/jobs/search?gh_jid=8384777",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "16/12/2026"
-  },
-  {
     "id": "gh_stripe_8160699",
     "source_key": "gh_stripe",
     "title": "Technical Account Manager",
@@ -13833,6 +13818,21 @@
       "B2B SaaS"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_stripe_8384777",
+    "source_key": "gh_stripe",
+    "title": "Technical Account Manager",
+    "company": "Stripe",
+    "category": "cdi",
+    "status": "open",
+    "location": "Sydney",
+    "url": "https://stripe.com/jobs/search?gh_jid=8384777",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "16/12/2026"
   },
   {
     "id": "gh_stripe_8324988",
