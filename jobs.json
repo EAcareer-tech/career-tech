@@ -199,21 +199,6 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_datadog_8460719",
-    "source_key": "gh_datadog",
-    "title": "Sales Development Representative",
-    "company": "Datadog",
-    "category": "graduate",
-    "status": "open",
-    "location": "Seoul, South Korea",
-    "url": "https://careers.datadoghq.com/detail/8460719/?gh_jid=8460719",
-    "tags": [
-      "SDR",
-      "Graduate Track"
-    ],
-    "first_seen": "08/12/2026"
-  },
-  {
     "id": "gh_datadog_7806043",
     "source_key": "gh_datadog",
     "title": "Sales Development Representative",
@@ -227,6 +212,21 @@
       "Graduate Track"
     ],
     "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_8460719",
+    "source_key": "gh_datadog",
+    "title": "Sales Development Representative",
+    "company": "Datadog",
+    "category": "graduate",
+    "status": "open",
+    "location": "Seoul, South Korea",
+    "url": "https://careers.datadoghq.com/detail/8460719/?gh_jid=8460719",
+    "tags": [
+      "SDR",
+      "Graduate Track"
+    ],
+    "first_seen": "08/12/2026"
   },
   {
     "id": "gh_datadog_7806117",
@@ -6042,6 +6042,34 @@
     "first_seen": "06/11/2026"
   },
   {
+    "id": "gh_databricks_8766584002",
+    "source_key": "gh_databricks",
+    "title": "Strategic Core Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "Los Angeles, California; Orange County, California; San Diego, California; Santa Barbara, California",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_databricks_8895633002",
+    "source_key": "gh_databricks",
+    "title": "Strategic Core Account Executive",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "United States",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "02/11/2026"
+  },
+  {
     "id": "gh_databricks_8929498002",
     "source_key": "gh_databricks",
     "title": "Strategic Core Account Executive",
@@ -6064,34 +6092,6 @@
     "status": "open",
     "location": "Paris, France",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_databricks_8895633002",
-    "source_key": "gh_databricks",
-    "title": "Strategic Core Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "United States",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "02/11/2026"
-  },
-  {
-    "id": "gh_databricks_8766584002",
-    "source_key": "gh_databricks",
-    "title": "Strategic Core Account Executive",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "Los Angeles, California; Orange County, California; San Diego, California; Santa Barbara, California",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002",
     "tags": [
       "Account Executive"
     ],
@@ -6210,20 +6210,6 @@
     "first_seen": "01/11/2026"
   },
   {
-    "id": "gh_databricks_8928999002",
-    "source_key": "gh_databricks",
-    "title": "Strategic Core Account Executive - Retail",
-    "company": "Databricks",
-    "category": "cdi",
-    "status": "open",
-    "location": "North Rhine-Westphalia, Germany",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "24/12/2026"
-  },
-  {
     "id": "gh_databricks_8903091002",
     "source_key": "gh_databricks",
     "title": "Strategic Core Account Executive - Retail",
@@ -6236,6 +6222,20 @@
       "Account Executive"
     ],
     "first_seen": "22/10/2026"
+  },
+  {
+    "id": "gh_databricks_8928999002",
+    "source_key": "gh_databricks",
+    "title": "Strategic Core Account Executive - Retail",
+    "company": "Databricks",
+    "category": "cdi",
+    "status": "open",
+    "location": "North Rhine-Westphalia, Germany",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "24/12/2026"
   },
   {
     "id": "gh_databricks_8895631002",
@@ -6434,14 +6434,28 @@
     "first_seen": "13/10/2026"
   },
   {
-    "id": "gh_datadog_1694375",
+    "id": "gh_datadog_6512586",
     "source_key": "gh_datadog",
     "title": "Commercial Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Denver, Colorado, USA",
-    "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
+    "location": "Seoul, South Korea",
+    "url": "https://careers.datadoghq.com/detail/6512586/?gh_jid=6512586",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_1497543",
+    "source_key": "gh_datadog",
+    "title": "Commercial Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543",
     "tags": [
       "Account Executive"
     ],
@@ -6476,28 +6490,28 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_1497543",
+    "id": "gh_datadog_6009777",
     "source_key": "gh_datadog",
     "title": "Commercial Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777",
     "tags": [
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_6512326",
+    "id": "gh_datadog_1694375",
     "source_key": "gh_datadog",
     "title": "Commercial Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Seoul, South Korea",
-    "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
+    "location": "Denver, Colorado, USA",
+    "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
     "tags": [
       "Account Executive"
     ],
@@ -6518,28 +6532,14 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_6009777",
-    "source_key": "gh_datadog",
-    "title": "Commercial Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Tokyo, Japan",
-    "url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_6512586",
+    "id": "gh_datadog_6512326",
     "source_key": "gh_datadog",
     "title": "Commercial Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
     "location": "Seoul, South Korea",
-    "url": "https://careers.datadoghq.com/detail/6512586/?gh_jid=6512586",
+    "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
     "tags": [
       "Account Executive"
     ],
@@ -6633,21 +6633,6 @@
     "first_seen": "13/10/2026"
   },
   {
-    "id": "gh_datadog_8484994",
-    "source_key": "gh_datadog",
-    "title": "Commercial Sales Engineer",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Dublin, Ireland",
-    "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "16/12/2026"
-  },
-  {
     "id": "gh_datadog_8473393",
     "source_key": "gh_datadog",
     "title": "Commercial Sales Engineer",
@@ -6656,6 +6641,21 @@
     "status": "open",
     "location": "Boston, Massachusetts, USA",
     "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "16/12/2026"
+  },
+  {
+    "id": "gh_datadog_8484994",
+    "source_key": "gh_datadog",
+    "title": "Commercial Sales Engineer",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Dublin, Ireland",
+    "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
@@ -6765,19 +6765,19 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_datadog_7409198",
+    "id": "gh_datadog_7492312",
     "source_key": "gh_datadog",
     "title": "Major Account Manager",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Boston, Massachusetts, USA; New York, New York, USA",
-    "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198",
+    "location": "Florida, USA, Remote; North Carolina, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
     ],
-    "first_seen": "28/09/2026"
+    "first_seen": "18/11/2026"
   },
   {
     "id": "gh_datadog_7630041",
@@ -6795,19 +6795,19 @@
     "first_seen": "22/10/2026"
   },
   {
-    "id": "gh_datadog_7492312",
+    "id": "gh_datadog_7409198",
     "source_key": "gh_datadog",
     "title": "Major Account Manager",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Florida, USA, Remote; North Carolina, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312",
+    "location": "Boston, Massachusetts, USA; New York, New York, USA",
+    "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
     ],
-    "first_seen": "18/11/2026"
+    "first_seen": "28/09/2026"
   },
   {
     "id": "gh_datadog_8125958",
@@ -6927,18 +6927,18 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_8303404",
+    "id": "gh_datadog_8334237",
     "source_key": "gh_datadog",
     "title": "Mid-Market Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Sao Paulo, Brazil",
-    "url": "https://careers.datadoghq.com/detail/8303404/?gh_jid=8303404",
+    "location": "Dubai, United Arab Emirates; Riyadh, Saudi Arabia",
+    "url": "https://careers.datadoghq.com/detail/8334237/?gh_jid=8334237",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "22/10/2026"
+    "first_seen": "02/11/2026"
   },
   {
     "id": "gh_datadog_6163246",
@@ -6949,6 +6949,34 @@
     "status": "open",
     "location": "Denver, Colorado, USA",
     "url": "https://careers.datadoghq.com/detail/6163246/?gh_jid=6163246",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_6665385",
+    "source_key": "gh_datadog",
+    "title": "Mid-Market Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "New York, New York, USA",
+    "url": "https://careers.datadoghq.com/detail/6665385/?gh_jid=6665385",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_6798820",
+    "source_key": "gh_datadog",
+    "title": "Mid-Market Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://careers.datadoghq.com/detail/6798820/?gh_jid=6798820",
     "tags": [
       "Account Executive"
     ],
@@ -6969,46 +6997,18 @@
     "first_seen": "05/10/2026"
   },
   {
-    "id": "gh_datadog_6798820",
+    "id": "gh_datadog_8303404",
     "source_key": "gh_datadog",
     "title": "Mid-Market Account Executive",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://careers.datadoghq.com/detail/6798820/?gh_jid=6798820",
+    "location": "Sao Paulo, Brazil",
+    "url": "https://careers.datadoghq.com/detail/8303404/?gh_jid=8303404",
     "tags": [
       "Account Executive"
     ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_8334237",
-    "source_key": "gh_datadog",
-    "title": "Mid-Market Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Dubai, United Arab Emirates; Riyadh, Saudi Arabia",
-    "url": "https://careers.datadoghq.com/detail/8334237/?gh_jid=8334237",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "02/11/2026"
-  },
-  {
-    "id": "gh_datadog_6665385",
-    "source_key": "gh_datadog",
-    "title": "Mid-Market Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "New York, New York, USA",
-    "url": "https://careers.datadoghq.com/detail/6665385/?gh_jid=6665385",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
+    "first_seen": "22/10/2026"
   },
   {
     "id": "gh_datadog_8096105",
@@ -7138,20 +7138,6 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_datadog_6685931",
-    "source_key": "gh_datadog",
-    "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Denver, Colorado, USA",
-    "url": "https://careers.datadoghq.com/detail/6685931/?gh_jid=6685931",
-    "tags": [
-      "SDR"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_8139396",
     "source_key": "gh_datadog",
     "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
@@ -7166,6 +7152,20 @@
     "first_seen": "13/10/2026"
   },
   {
+    "id": "gh_datadog_6685931",
+    "source_key": "gh_datadog",
+    "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Denver, Colorado, USA",
+    "url": "https://careers.datadoghq.com/detail/6685931/?gh_jid=6685931",
+    "tags": [
+      "SDR"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_datadog_7003239",
     "source_key": "gh_datadog",
     "title": "Sales Development Representative (LATAM - Spanish Speaking)",
@@ -7176,21 +7176,6 @@
     "url": "https://careers.datadoghq.com/detail/7003239/?gh_jid=7003239",
     "tags": [
       "SDR"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_7905276",
-    "source_key": "gh_datadog",
-    "title": "Senior Commercial Counsel",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Singapore, Singapore",
-    "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
     ],
     "first_seen": "28/09/2026"
   },
@@ -7210,6 +7195,21 @@
     "first_seen": "20/11/2026"
   },
   {
+    "id": "gh_datadog_7905276",
+    "source_key": "gh_datadog",
+    "title": "Senior Commercial Counsel",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Singapore, Singapore",
+    "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_datadog_8046392",
     "source_key": "gh_datadog",
     "title": "Senior Technical Account Manager - East",
@@ -7221,6 +7221,20 @@
     "tags": [
       "Tech Sales",
       "B2B SaaS"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_7117086",
+    "source_key": "gh_datadog",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://careers.datadoghq.com/detail/7117086/?gh_jid=7117086",
+    "tags": [
+      "Account Executive"
     ],
     "first_seen": "28/09/2026"
   },
@@ -7239,6 +7253,20 @@
     "first_seen": "13/10/2026"
   },
   {
+    "id": "gh_datadog_8157360",
+    "source_key": "gh_datadog",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Florida, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
     "id": "gh_datadog_8413335",
     "source_key": "gh_datadog",
     "title": "Strategic Account Executive",
@@ -7251,6 +7279,20 @@
       "Account Executive"
     ],
     "first_seen": "27/11/2026"
+  },
+  {
+    "id": "gh_datadog_8421876",
+    "source_key": "gh_datadog",
+    "title": "Strategic Account Executive",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/11/2026"
   },
   {
     "id": "gh_datadog_8419878",
@@ -7435,34 +7477,6 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_7117086",
-    "source_key": "gh_datadog",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://careers.datadoghq.com/detail/7117086/?gh_jid=7117086",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_8157360",
-    "source_key": "gh_datadog",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Florida, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_7057036",
     "source_key": "gh_datadog",
     "title": "Strategic Account Executive",
@@ -7531,20 +7545,6 @@
       "Account Executive"
     ],
     "first_seen": "28/09/2026"
-  },
-  {
-    "id": "gh_datadog_8421876",
-    "source_key": "gh_datadog",
-    "title": "Strategic Account Executive",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Tokyo, Japan",
-    "url": "https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/11/2026"
   },
   {
     "id": "gh_datadog_8184643",
@@ -7659,20 +7659,6 @@
     "first_seen": "13/10/2026"
   },
   {
-    "id": "gh_datadog_7439149",
-    "source_key": "gh_datadog",
-    "title": "Strategic Account Executive, Public Sector Japan, FED",
-    "company": "Datadog",
-    "category": "cdi",
-    "status": "open",
-    "location": "Tokyo, Japan",
-    "url": "https://careers.datadoghq.com/detail/7439149/?gh_jid=7439149",
-    "tags": [
-      "Account Executive"
-    ],
-    "first_seen": "28/09/2026"
-  },
-  {
     "id": "gh_datadog_7439569",
     "source_key": "gh_datadog",
     "title": "Strategic Account Executive, Public Sector Japan, FED",
@@ -7681,6 +7667,20 @@
     "status": "open",
     "location": "Tokyo, Japan",
     "url": "https://careers.datadoghq.com/detail/7439569/?gh_jid=7439569",
+    "tags": [
+      "Account Executive"
+    ],
+    "first_seen": "28/09/2026"
+  },
+  {
+    "id": "gh_datadog_7439149",
+    "source_key": "gh_datadog",
+    "title": "Strategic Account Executive, Public Sector Japan, FED",
+    "company": "Datadog",
+    "category": "cdi",
+    "status": "open",
+    "location": "Tokyo, Japan",
+    "url": "https://careers.datadoghq.com/detail/7439149/?gh_jid=7439149",
     "tags": [
       "Account Executive"
     ],
@@ -7701,14 +7701,14 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_6430945",
+    "id": "gh_datadog_7314667",
     "source_key": "gh_datadog",
     "title": "Strategic Account Executive (SLED)",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "California, USA, Remote",
-    "url": "https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945",
+    "location": "Boston, Massachusetts, USA; New York, New York, USA",
+    "url": "https://careers.datadoghq.com/detail/7314667/?gh_jid=7314667",
     "tags": [
       "Account Executive"
     ],
@@ -7729,14 +7729,14 @@
     "first_seen": "28/09/2026"
   },
   {
-    "id": "gh_datadog_7314667",
+    "id": "gh_datadog_6430945",
     "source_key": "gh_datadog",
     "title": "Strategic Account Executive (SLED)",
     "company": "Datadog",
     "category": "cdi",
     "status": "open",
-    "location": "Boston, Massachusetts, USA; New York, New York, USA",
-    "url": "https://careers.datadoghq.com/detail/7314667/?gh_jid=7314667",
+    "location": "California, USA, Remote",
+    "url": "https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945",
     "tags": [
       "Account Executive"
     ],
@@ -10013,21 +10013,6 @@
       "B2B SaaS"
     ],
     "first_seen": "20/12/2026"
-  },
-  {
-    "id": "ashby_openai_id_e582ac3cf69b",
-    "source_key": "ashby_openai",
-    "title": "Account Director, AI Natives & Startups | New Business",
-    "company": "OpenAI",
-    "category": "cdi",
-    "status": "open",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f",
-    "tags": [
-      "New Business"
-    ],
-    "first_seen": "20/12/2026",
-    "salary": "$324K – $360K • Offers Equity • Offers Commission"
   },
   {
     "id": "ashby_openai_id_99d3d9ceeaf9",
@@ -32164,6 +32149,21 @@
       "B2B SaaS"
     ],
     "first_seen": "20/12/2026"
+  },
+  {
+    "id": "ashby_openai_id_e582ac3cf69b",
+    "source_key": "ashby_openai",
+    "title": "Account Director, AI Natives & Startups | New Business",
+    "company": "OpenAI",
+    "category": "cdi",
+    "status": "closed",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f",
+    "tags": [
+      "New Business"
+    ],
+    "first_seen": "20/12/2026",
+    "salary": "$324K – $360K • Offers Equity • Offers Commission"
   },
   {
     "id": "ashby_openai_id_f1f0d011d185",
