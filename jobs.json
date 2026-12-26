@@ -822,14 +822,14 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_anthropic_5426933008",
+    "id": "gh_anthropic_5447368008",
     "source_key": "gh_anthropic",
     "title": "Applied AI Architect, Partnerships",
     "company": "Anthropic",
     "category": "cdi",
     "status": "open",
-    "location": "Munich, Germany",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
+    "location": "Bangalore, India",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
@@ -852,21 +852,6 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_anthropic_5447368008",
-    "source_key": "gh_anthropic",
-    "title": "Applied AI Architect, Partnerships",
-    "company": "Anthropic",
-    "category": "cdi",
-    "status": "open",
-    "location": "Bangalore, India",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
-    "tags": [
-      "Tech Sales",
-      "B2B SaaS"
-    ],
-    "first_seen": "20/12/2026"
-  },
-  {
     "id": "gh_anthropic_5472677008",
     "source_key": "gh_anthropic",
     "title": "Applied AI Architect, Partnerships",
@@ -875,6 +860,21 @@
     "status": "open",
     "location": "Sydney, Australia",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "20/12/2026"
+  },
+  {
+    "id": "gh_anthropic_5426933008",
+    "source_key": "gh_anthropic",
+    "title": "Applied AI Architect, Partnerships",
+    "company": "Anthropic",
+    "category": "cdi",
+    "status": "open",
+    "location": "Munich, Germany",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
     "tags": [
       "Tech Sales",
       "B2B SaaS"
@@ -955,20 +955,6 @@
     "first_seen": "20/12/2026"
   },
   {
-    "id": "gh_anthropic_5396186008",
-    "source_key": "gh_anthropic",
-    "title": "Business Development Representative",
-    "company": "Anthropic",
-    "category": "cdi",
-    "status": "open",
-    "location": "San Francisco, CA | New York City, NY",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396186008",
-    "tags": [
-      "BDR"
-    ],
-    "first_seen": "20/12/2026"
-  },
-  {
     "id": "gh_anthropic_5496157008",
     "source_key": "gh_anthropic",
     "title": "Business Development Representative",
@@ -991,6 +977,20 @@
     "status": "open",
     "location": "Dublin, IE",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008",
+    "tags": [
+      "BDR"
+    ],
+    "first_seen": "20/12/2026"
+  },
+  {
+    "id": "gh_anthropic_5396186008",
+    "source_key": "gh_anthropic",
+    "title": "Business Development Representative",
+    "company": "Anthropic",
+    "category": "cdi",
+    "status": "open",
+    "location": "San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396186008",
     "tags": [
       "BDR"
     ],
@@ -1053,6 +1053,21 @@
       "GTM / BizOps"
     ],
     "first_seen": "20/12/2026"
+  },
+  {
+    "id": "gh_anthropic_5519906008",
+    "source_key": "gh_anthropic",
+    "title": "Commercial Counsel, Japan",
+    "company": "Anthropic",
+    "category": "cdi",
+    "status": "open",
+    "location": "Tokyo, Japan",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008",
+    "tags": [
+      "Tech Sales",
+      "B2B SaaS"
+    ],
+    "first_seen": "26/12/2026"
   },
   {
     "id": "gh_anthropic_5499848008",
